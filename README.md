@@ -32,8 +32,6 @@ curl http://localhost:5000/ready
 curl http://localhost:5000/health
 
 
-You should see JSON responses like:
-
 {"status": "ALIVE"}
 {"status": "UP"}
 {"live": "ALIVE", "ready": "UP"}
