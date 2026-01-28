@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: flask-healthcheck
+Version: 0.1.0
+Summary: Flask health check app with database readiness probe
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Requires-Dist: flask
